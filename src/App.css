@@ -1,0 +1,183 @@
+#root {
+  max-width: 1280px !important;
+  margin: 0 auto !important;
+  padding: 2rem !important;
+  text-align: center !important;
+}
+
+.logo {
+  height: 6em !important;
+  padding: 1.5em !important;
+  will-change: filter !important;
+  transition: filter 300ms !important;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa) !important;
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa) !important;
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg) !important;
+  }
+  to {
+    transform: rotate(360deg) !important;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em !important;
+}
+
+.read-the-docs {
+  color: #888 !important;
+}
+
+/* --- Universal Form Styles --- */
+.form-container {
+  max-width: 500px !important;
+  margin: 40px auto !important;
+  background: #f9f9f9 !important;
+  border-radius: 16px !important;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.08) !important;
+  padding: 32px 24px !important;
+  direction: rtl !important;
+}
+
+.form-main {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 16px !important;
+}
+
+.form-input, .form-select {
+  padding: 10px 12px !important;
+  border: 1px solid #ddd !important;
+  border-radius: 8px !important;
+  font-size: 1rem !important;
+  outline: none !important;
+  transition: border 0.2s !important;
+}
+
+.form-input:focus, .form-select:focus {
+  border-color: #1976d2 !important;
+}
+
+.form-label {
+  font-weight: bold !important;
+  margin-bottom: 4px !important;
+  color: #1565c0 !important;
+  font-size: 1.05em !important;
+  margin-left: 4px !important;
+}
+
+.form-button {
+  background: #1976d2 !important;
+  color: #fff !important;
+  border: none !important;
+  border-radius: 8px !important;
+  padding: 12px !important;
+  font-size: 1.1rem !important;
+  cursor: pointer !important;
+  margin-top: 24px !important;
+  transition: background 0.2s !important;
+  font-weight: bold !important;
+  box-shadow: 0 2px 8px rgba(25, 118, 210, 0.08) !important;
+}
+
+.form-button:hover {
+  background: #1565c0 !important;
+}
+/* --- End Universal Form Styles --- */
+
+/* يمكنك استبدال الكلاسات في جميع الشاشات: 
+  register-container => form-container
+  register-form => form-main
+  register-input => form-input
+  register-select => form-select
+  register-label => form-label
+  register-button => form-button
+*/
+
+/* --- Register Form Styles (deprecated, use universal above) --- */
+.register-container {
+  max-width: 500px !important;
+  margin: 40px auto !important;
+  background: #fff !important;
+  border-radius: 16px !important;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.08) !important;
+  padding: 32px 24px !important;
+  direction: rtl !important;
+}
+
+.register-form {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 16px !important;
+}
+
+.register-input, .register-select {
+  padding: 10px 12px !important;
+  border: 1px solid #ddd !important;
+  border-radius: 8px !important;
+  font-size: 1rem !important;
+  outline: none !important;
+  transition: border 0.2s !important;
+}
+
+.register-input:focus, .register-select:focus {
+  border-color: #1976d2 !important;
+}
+
+.register-label {
+  font-weight: bold !important;
+  margin-bottom: 4px !important;
+  color: #1976d2 !important;
+}
+
+.register-button {
+  background: #1976d2 !important;
+  color: #fff !important;
+  border: none !important;
+  border-radius: 8px !important;
+  padding: 12px !important;
+  font-size: 1.1rem !important;
+  cursor: pointer !important;
+  margin-top: 12px !important;
+  transition: background 0.2s !important;
+}
+
+.register-button:hover {
+  background: #1565c0 !important;
+}
+/* --- End Register Form Styles --- */
+
+.donor-item {
+  background: #fff !important;
+  color: #222 !important;
+  border: 1px solid #e0e0e0 !important;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07) !important;
+  margin: 12px 0 !important;
+  padding: 16px !important;
+  border-radius: 12px !important;
+}
+
+/* تحسين لون عنوان قائمة المتبرعين */
+.form-container h2 {
+  background: #1976d2 !important;
+  color: #fff !important;
+  padding: 12px 0 !important;
+  border-radius: 8px !important;
+  margin-bottom: 24px !important;
+  font-size: 1.3em !important;
+  font-weight: bold !important;
+  box-shadow: 0 2px 8px rgba(25, 118, 210, 0.08) !important;
+}
